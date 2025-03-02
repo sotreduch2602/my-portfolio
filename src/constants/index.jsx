@@ -28,10 +28,10 @@ export const NAVIGATION_LINKS = [
 ];
 
 export const PROFILE = {
-  name: "David Stones",
+  name: "Nguyen Le Nguyen",
   role: "Full Stack Developer",
   subheading:
-    "With 10 years of full-stack development experience, I build efficient, scalable web applications. Not on the job hunt, but always curious about interesting projects.",
+    "Dedicated Full Stack Developer with over 2 years of experience in database management, frontend technologies (HTML/CSS/JavaScript, React). Seeking to leverage my technical skills and knowledge in a collaborative team environment to deliver high-quality project outcomes.",
 };
 
 export const PROJECTS = [
