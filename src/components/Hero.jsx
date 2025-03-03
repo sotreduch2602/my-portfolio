@@ -1,13 +1,14 @@
 import { useRef } from "react";
 import { PROFILE } from "../constants";
 import { RiArrowRightUpLine } from "@remixicon/react";
-
+import nguyen from "../assets/nguyen.jpg";
+import "./Hero.css"
 const Hero = () => {
   const heroRef = useRef(null);
 
   return (
     <section
-      className="flex min-h-screen flex-col items-center justify-center gap-4 lg:gap-6"
+      className=" block flex min-h-screen flex-col items-center justify-center gap-4 lg:gap-6"
       rel={heroRef}
     >
       <div className="mt-8 lg:mt-20">
@@ -32,6 +33,13 @@ const Hero = () => {
         <span>Download Resumé</span>
         <RiArrowRightUpLine />
       </a>
+      <img
+        src={nguyen}
+        alt={PROFILE.name}
+        width={400}
+        height="400"
+        className="hero-img rounded-3xl border border-purple-300/20 p-1"
+      />
     </section>
   );
 };
