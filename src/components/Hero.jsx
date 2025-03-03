@@ -2,13 +2,11 @@ import { useRef } from "react";
 import { PROFILE } from "../constants";
 import { RiArrowRightUpLine } from "@remixicon/react";
 import nguyen from "../assets/nguyen.jpg";
-import "./Hero.css"
 const Hero = () => {
   const heroRef = useRef(null);
-
   return (
     <section
-      className=" block flex min-h-screen flex-col items-center justify-center gap-4 lg:gap-6"
+      className="flex w-screen min-h-screen flex-col items-center justify-center gap-4 lg:gap-6"
       rel={heroRef}
     >
       <div className="mt-8 lg:mt-20">
