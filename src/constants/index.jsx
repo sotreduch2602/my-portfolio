@@ -12,6 +12,7 @@ import {
   RiJavascriptLine,
   RiReactjsLine,
   RiNodeTree,
+  RiDatabase2Line,
 } from "@remixicon/react";
 import {
   RiDatabaseLine,
@@ -108,12 +109,9 @@ export const SKILLS = [
     name: "React",
     icon: <RiReactjsLine className="text-blue-400" />,
   },
+
   {
-    name: "Node.js",
-    icon: <RiNodeTree className="text-green-500" />,
-  },
-  {
-    name: "MongoDB",
+    name: "SQL DBMS",
     icon: <RiDatabaseLine className="text-green-600" />,
   },
   {
@@ -121,8 +119,18 @@ export const SKILLS = [
     icon: <RiCodeSSlashLine className="text-teal-400" />,
   },
   {
-    name: "GraphQL",
-    icon: <RiGitBranchLine className="text-pink-400" />,
+    name: "C# Language",
+    icon: (
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/358/358879.png"
+        className="text-pink-400"
+        style={{ width: "24px" }}
+      />
+    ),
+  },
+  {
+    name: "Oracle DBMS",
+    icon: <RiDatabase2Line className="text-orange-400 mt-0.5" />,
   },
 ];
 

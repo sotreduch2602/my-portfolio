@@ -38,17 +38,15 @@ const Navbar = () => {
             <div>
               <ul className="flex items-center gap-4">
                 {NAVIGATION_LINKS.map((item, index) => (
-                  <>
-                    <li key={index}>
-                      <a
-                        className="text-sm hover:text-stone-300"
-                        href={item.href}
-                        onClick={(e) => handleLinkClick(e, item.href)}
-                      >
-                        {item.label}
-                      </a>
-                    </li>
-                  </>
+                  <li key={index}>
+                    <a
+                      className="text-sm hover:text-stone-300"
+                      href={item.href}
+                      onClick={(e) => handleLinkClick(e, item.href)}
+                    >
+                      {item.label}
+                    </a>
+                  </li>
                 ))}
               </ul>
             </div>
@@ -56,11 +54,11 @@ const Navbar = () => {
         </div>
 
         {/* Mobile Menu */}
-        <div className="py-2 backdrop-blur-md lg:hidden ">
+        <div className="py-2 backdrop-blur-md lg:hidden rounded-b-lg ">
           <div className="flex items-center justify-between ">
             <div>
               <a href="#">
-                <span className="pl-2 uppercase ">David Stones</span>
+                <span className="pl-2 uppercase ">Nguyen Le Nguyen</span>
               </a>
             </div>
 

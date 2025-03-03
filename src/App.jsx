@@ -1,5 +1,7 @@
 import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
+import Project from "./components/Project";
+import Skills from "./components/Skills";
 
 const App = () => {
   return (
@@ -8,6 +10,8 @@ const App = () => {
       <div className="relative z-10">
         <Navbar />
         <Hero />
+        <Project />
+        <Skills/>
       </div>
     </main>
   );
