@@ -3,6 +3,7 @@ import { SKILLS } from "../constants";
 
 const Skills = () => {
   const skillsRef = useRef(null);
+
   return (
     <section className="py-16" id="skills" ref={skillsRef}>
       <div className="px-4">
