@@ -1,25 +1,27 @@
-import { useRef, useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { EXPERIENCES } from "../constants";
 import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const Experience = () => {
   const expRef = useRef(null);
 
   useEffect(() => {
-    gsap.registerPlugin(ScrollTrigger);
+    const ctx = gsap.context(() => {
+      gsap.from(".experience-item", {
+        opacity: 0,
+        y: 50,
+        duration: 1,
+        ease: "power3.out",
+        stagger: 0.3,
+        scrollTrigger: {
+          trigger: expRef.current,
+          start: "top 80% ",
+          toggleActions: "play none none none",
+        },
+      });
+    }, expRef);
 
-    gsap.from(expRef.current.children, {
-      scrollTrigger: {
-        trigger: expRef.current,
-        start: "top center+=100",
-        toggleActions: "play none none reverse",
-      },
-      opacity: 0,
-      y: 50,
-      duration: 1,
-      stagger: 0.2,
-    });
+    return () => ctx.revert();
   }, []);
 
   return (
@@ -32,7 +34,7 @@ const Experience = () => {
           {EXPERIENCES.map((exp, index) => (
             <div
               key={index}
-              className="flex flex-col items-start justify-between md:flex-row"
+              className="experience-item flex flex-col items-start justify-between md:flex-row"
             >
               <div className="w-full text-sm font-semibold text-stone-300 md:w-1/4 lg:text-lg">
                 {exp.yearRange}
@@ -49,7 +51,7 @@ const Experience = () => {
                   {exp.techStack.map((tech, index) => (
                     <span
                       key={index}
-                      className="rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-800"
+                      className="rounded-full bg-blue-200 px-3 py-1 text-xs font-semibold text-blue-800"
                     >
                       {tech}
                     </span>
