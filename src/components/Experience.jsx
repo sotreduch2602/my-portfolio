@@ -1,30 +1,25 @@
-import { useEffect, useRef } from "react";
+import { useRef, useEffect } from "react";
 import { EXPERIENCES } from "../constants";
 import gsap from "gsap";
-import ScrollTrigger from "gsap/ScrollTrigger";
-
-gsap.registerPlugin(ScrollTrigger);
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 const Experience = () => {
   const expRef = useRef(null);
 
   useEffect(() => {
-    const ctx = gsap.context(() => {
-      gsap.from(".experience-item", {
-        opacity: 0,
-        y: 50,
-        duration: 1,
-        ease: "power3.out",
-        stagger: 0.3,
-        scrollTrigger: {
-          trigger: expRef.current,
-          start: "top 80% ",
-          toggleActions: "play none none none",
-        },
-      });
-    }, expRef);
+    gsap.registerPlugin(ScrollTrigger);
 
-    return () => ctx.revert();
+    gsap.from(expRef.current.children, {
+      scrollTrigger: {
+        trigger: expRef.current,
+        start: "top center+=100",
+        toggleActions: "play none none reverse",
+      },
+      opacity: 0,
+      y: 50,
+      duration: 1,
+      stagger: 0.2,
+    });
   }, []);
 
   return (
@@ -37,7 +32,7 @@ const Experience = () => {
           {EXPERIENCES.map((exp, index) => (
             <div
               key={index}
-              className="experience-item flex flex-col items-start justify-between md:flex-row"
+              className="flex flex-col items-start justify-between md:flex-row"
             >
               <div className="w-full text-sm font-semibold text-stone-300 md:w-1/4 lg:text-lg">
                 {exp.yearRange}
@@ -45,7 +40,7 @@ const Experience = () => {
               <div className="w-full md:w-3/4">
                 <h3 className="mb-2 text-lg lg:text-2xl">
                   {exp.role} - {""}
-                  <span className="bg-gradient-to-b from-purple-400 to-pink-200 bg-clip-text text-transparent">
+                  <span className="bg-gradient-to-b from-blue-400 to-blue-200 bg-clip-text text-transparent">
                     {exp.company}
                   </span>
                 </h3>
@@ -54,7 +49,7 @@ const Experience = () => {
                   {exp.techStack.map((tech, index) => (
                     <span
                       key={index}
-                      className="rounded-full bg-purple-200 px-3 py-1 text-xs font-semibold text-purple-800"
+                      className="rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold text-blue-800"
                     >
                       {tech}
                     </span>

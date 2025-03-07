@@ -1,8 +1,14 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { NAVIGATION_LINKS } from "../constants";
 import { RiCloseLine, RiMenu3Line } from "@remixicon/react";
+import gsap from "gsap";
+import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 
 const Navbar = () => {
+  useEffect(() => {
+    gsap.registerPlugin(ScrollToPlugin);
+  }, []);
+
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const toggleMobileMenu = () => {
     setIsMobileMenuOpen(!isMobileMenuOpen);
@@ -13,12 +19,16 @@ const Navbar = () => {
     const targetElement = document.querySelector(href);
     if (targetElement) {
       const offset = -85;
-      const elementPosition = targetElement.getBoudingClientRect().top;
+      const elementPosition = targetElement.getBoundingClientRect().top;
       const offsetPosition = elementPosition + window.scrollY + offset;
 
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: "smooth",
+      gsap.to(window, {
+        duration: 1,
+        scrollTo: {
+          y: offsetPosition,
+          autoKill: false
+        },
+        ease: "power2.inOut"
       });
     }
     setIsMobileMenuOpen(false);
