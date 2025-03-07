@@ -1,8 +1,31 @@
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { EXPERIENCES } from "../constants";
+import gsap from "gsap";
+import ScrollTrigger from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
 
 const Experience = () => {
   const expRef = useRef(null);
+
+  useEffect(() => {
+    const ctx = gsap.context(() => {
+      gsap.from(".experience-item", {
+        opacity: 0,
+        y: 50,
+        duration: 1,
+        ease: "power3.out",
+        stagger: 0.3,
+        scrollTrigger: {
+          trigger: expRef.current,
+          start: "top 80% ",
+          toggleActions: "play none none none",
+        },
+      });
+    }, expRef);
+
+    return () => ctx.revert();
+  }, []);
 
   return (
     <section className="py-16" id="experience" ref={expRef}>
@@ -14,7 +37,7 @@ const Experience = () => {
           {EXPERIENCES.map((exp, index) => (
             <div
               key={index}
-              className="flex flex-col items-start justify-between md:flex-row"
+              className="experience-item flex flex-col items-start justify-between md:flex-row"
             >
               <div className="w-full text-sm font-semibold text-stone-300 md:w-1/4 lg:text-lg">
                 {exp.yearRange}

@@ -8,7 +8,7 @@ const Navbar = () => {
     setIsMobileMenuOpen(!isMobileMenuOpen);
   };
 
-  const handLinkClick = (e, href) => {
+  const handleLinkClick = (e, href) => {
     e.preventDefault();
     const targetElement = document.querySelector(href);
     if (targetElement) {
