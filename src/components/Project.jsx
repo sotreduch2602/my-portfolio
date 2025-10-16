@@ -2,7 +2,7 @@ import { useEffect, useRef } from "react";
 import { PROJECTS } from "../constants";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-gsap.registerPlugin(ScrollTrigger)
+gsap.registerPlugin(ScrollTrigger);
 
 const Project = () => {
   const projectsRef = useRef(null);
@@ -58,7 +58,7 @@ const Project = () => {
                       {project.techStack.map((tech, index) => (
                         <li
                           key={index}
-                          className="mb-1 mr-2 inline-block rounded-full border-2 border-pink-500/30 px-3 py-1 text-sm font-semibold"
+                          className="mb-1 mr-2 cursor-pointer inline-block rounded-full border-2 border-pink-500/30 px-3 py-1 text-sm font-semibold"
                         >
                           {tech}
                         </li>

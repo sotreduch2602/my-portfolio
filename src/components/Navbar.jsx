@@ -9,7 +9,6 @@ const Navbar = () => {
   };
 
   const handleLinkClick = (e, href) => {
-    e.preventDefault();
     const targetElement = document.querySelector(href);
     if (targetElement) {
       const offset = -85;
@@ -28,8 +27,8 @@ const Navbar = () => {
     <div>
       <nav className="fixed left-0 right-0 z-50 lg:top-4">
         {/* Desktop Menu */}
-        <div className="mx-auto hidden max-w-xl items-center justify-center rounded-full border border-white/30 py-2 backdrop-blur-lg lg:flex">
-          <div className="flex items-center justify-between gap-6">
+        <div className="mx-auto hidden md:max-w-6/10 lg:max-w-4/10  items-center justify-center rounded-full border border-white/30 py-2 backdrop-blur-lg lg:flex">
+          <div className="flex items-center justify-between gap-6 px-6">
             <div>
               <a href="/">
                 <span className="uppercase">Nguyen Le Nguyen</span>
@@ -54,7 +53,7 @@ const Navbar = () => {
         </div>
 
         {/* Mobile Menu */}
-        <div className="py-2 backdrop-blur-md lg:hidden rounded-b-lg ">
+        <div className="py-2 bg-black-600 backdrop-blur-md lg:hidden rounded-b-lg ">
           <div className="flex items-center justify-between ">
             <div>
               <a href="#">

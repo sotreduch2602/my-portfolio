@@ -5,6 +5,7 @@ import Skills from "./components/Skills";
 import Experience from "./components/Experience";
 import Education from "./components/Education";
 import Contact from "./components/Contact";
+import DProject from "./components/DProject";
 
 const App = () => {
   return (
@@ -14,10 +15,11 @@ const App = () => {
         <Navbar />
         <Hero />
         <Project />
+        <DProject />
         <Skills />
         <Experience />
         <Education />
-        <Contact/>
+        <Contact />
       </div>
     </main>
   );

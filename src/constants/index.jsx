@@ -1,27 +1,24 @@
 import project1 from "../assets/project1.webp";
 import project2 from "../assets/project2.webp";
-import project3 from "../assets/project3.webp";
-import project4 from "../assets/project4.webp";
-import project5 from "../assets/project5.webp";
-import project6 from "../assets/project6.webp";
 import personImage from "../assets/testimonial.webp";
+import sneaker1 from "../assets/3DModel/Sneaker1-snapshot.jpg";
+import sneaker2 from "../assets/3DModel/Sneaker2-snapshot.jpg";
+import sneaker3 from "../assets/3DModel/Sneaker3-snapshot.jpg";
+import sneaker4 from "../assets/3DModel/Sneaker4-snapshot.jpg";
+import sneaker5 from "../assets/3DModel/Sneaker5-snapshot.jpg";
+import sneaker6 from "../assets/3DModel/Sneaker6-snapshot.jpg";
 
 import {
   RiHtml5Line,
   RiCss3Line,
   RiJavascriptLine,
   RiReactjsLine,
-  RiNodeTree,
-  RiDatabase2Line,
 } from "@remixicon/react";
-import {
-  RiDatabaseLine,
-  RiCodeSSlashLine,
-  RiGitBranchLine,
-} from "@remixicon/react";
+import { RiDatabaseLine, RiCodeSSlashLine } from "@remixicon/react";
 
 export const NAVIGATION_LINKS = [
   { label: "Projects", href: "#projects" },
+  { label: "3D Projects", href: "#dprojects" },
   { label: "Skills", href: "#skills" },
   { label: "Work Experience", href: "#experience" },
   { label: "Education", href: "#education" },
@@ -38,57 +35,72 @@ export const PROFILE = {
 export const PROJECTS = [
   {
     id: 1,
-    title: "E-commerce Website",
+    title: "Techshop Project",
     description:
       "A full-featured e-commerce website built with React and Node.js. It includes user authentication, product management, and an integrated payment gateway.",
     techStack: ["React", "Node.js", "Express", "MongoDB"],
     imgSrc: project1,
-    link: "https://example-ecommerce.com",
+    link: "https://tinyurl.com/3kfj9yn7",
   },
   {
     id: 2,
     title: "Social Media App",
     description:
       "A real-time social media app with chat, notifications, and a customizable profile page. Built with React, Firebase, and Redux for state management.",
-    techStack: ["React", "Firebase", "Redux"],
+    techStack: ["HTML", "CSS", "JS", "Blade", "PHP"],
     imgSrc: project2,
-    link: "https://example-socialapp.com",
+    link: "https://github.com/sotreduch2602/booking_motels_laravel_final",
+  },
+];
+
+export const DPROJECTS = [
+  {
+    id: 1,
+    title: "SNEAKER 1",
+    description: "Sporty sneaker with optimized topology for smooth rendering.",
+    techStack: ["Maya", "Substance Painter", "Zbrush", "Marmoset"],
+    imgSrc: sneaker1,
+    link: "https://go.echo3d.co/6QKg",
+  },
+  {
+    id: 2,
+    title: "SNEAKER 2",
+    description: "Detailed 3D sneaker model with realistic textures.",
+    techStack: ["Maya", "Substance Painter", "Zbrush", "Marmoset"],
+    imgSrc: sneaker2,
+    link: "https://go.echo3d.co/odXx",
   },
   {
     id: 3,
-    title: "Portfolio Website",
-    description:
-      "A personal portfolio website showcasing projects and skills. Fully responsive and optimized for performance.",
-    techStack: ["Next.js", "Tailwind CSS"],
-    imgSrc: project3,
-    link: "https://myportfolio.com",
+    title: "SNEAKER 3",
+    description: "Casual sneaker model with realistic material finishes.",
+    techStack: ["Maya", "Substance Painter", "Zbrush", "Marmoset"],
+    imgSrc: sneaker3,
+    link: "https://go.echo3d.co/W7kD",
   },
   {
     id: 4,
-    title: "Blog Platform",
-    description:
-      "A blogging platform with a content management system, user authentication, and an intuitive editor.",
-    techStack: ["Ruby on Rails", "PostgreSQL", "Tailwind CSS"],
-    imgSrc: project4,
-    link: "https://example-blogplatform.com",
+    title: "SNEAKER 4",
+    description: "Classic design with clean lines and high-quality textures.",
+    techStack: ["Maya", "Substance Painter", "Zbrush", "Marmoset"],
+    imgSrc: sneaker4,
+    link: "https://go.echo3d.co/b9iX",
   },
   {
     id: 5,
-    title: "Task Management App",
-    description:
-      "A task management tool with user authentication, reminders, and collaboration features.",
-    techStack: ["Angular", "Firebase", "Material UI"],
-    imgSrc: project5,
-    link: "https://example-taskapp.com",
+    title: "SNEAKER 5",
+    description: "High-performance sneaker optimized for 3D applications.",
+    techStack: ["Maya", "Substance Painter", "Zbrush", "Marmoset"],
+    imgSrc: sneaker5,
+    link: "https://go.echo3d.co/PHUq",
   },
   {
     id: 6,
-    title: "Online Learning Platform",
-    description:
-      "An e-learning platform offering video courses, quizzes, and progress tracking for students.",
-    techStack: ["Vue.js", "Node.js", "MongoDB", "Express"],
-    imgSrc: project6,
-    link: "https://example-learningplatform.com",
+    title: "SNEAKER 6",
+    description: "Modern sneaker with detailed mesh and color variants.",
+    techStack: ["Maya", "Substance Painter", "Zbrush", "Marmoset"],
+    imgSrc: sneaker6,
+    link: "https://go.echo3d.co/Kr22",
   },
 ];
 
@@ -119,18 +131,34 @@ export const SKILLS = [
     icon: <RiCodeSSlashLine className="text-teal-400" />,
   },
   {
-    name: "C# Language",
+    name: "Zbrush",
     icon: (
       <img
-        src="https://cdn-icons-png.flaticon.com/512/358/358879.png"
+        src="https://images.seeklogo.com/logo-png/15/1/zbrush-logo-png_seeklogo-155828.png"
         className="text-pink-400"
         style={{ width: "24px" }}
       />
     ),
   },
   {
-    name: "Oracle DBMS",
-    icon: <RiDatabase2Line className="text-orange-400 mt-0.5" />,
+    name: "Substance Painter",
+    icon: (
+      <img
+        src="https://images.seeklogo.com/logo-png/44/1/substance-painter-logo-png_seeklogo-440135.png"
+        className="text-pink-400"
+        style={{ width: "24px" }}
+      />
+    ),
+  },
+  {
+    name: "Maya",
+    icon: (
+      <img
+        src="https://images.seeklogo.com/logo-png/30/1/autodesk-maya-logo-png_seeklogo-308077.png"
+        className="text-pink-400"
+        style={{ width: "24px" }}
+      />
+    ),
   },
 ];
 
